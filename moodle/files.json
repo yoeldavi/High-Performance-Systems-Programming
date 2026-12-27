@@ -1,0 +1,171 @@
+{
+ "files": [
+  {
+   "kind": "lecture",
+   "title": "הרצאה 2 · Memory Management",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/lectures/Lecture%202%20-%20Memory%20Management.pptx",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "lecture",
+   "title": "Memory Layout, Alignment, Cache and Locality",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/lectures/Lecture%203%20-%20Memory%20Layout%20Alignment%20Cache%20Locality.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "lecture",
+   "title": "הרצאה 4 · Code Optimization in C",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/lectures/Lecture%204%20-%20Code%20Optimization%20in%20C.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "lecture",
+   "title": "הרצאה 5 · Pthreads in C",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/lectures/Lecture%205%20-%20Pthreads%20in%20C.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "lecture",
+   "title": "הרצאה 6 · MESI Cache Coherence",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/lectures/Lecture%206%20-%20MESI%20Cache%20Coherence.pptx",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "lecture",
+   "title": "הרצאה 7 · OpenMP (גרסת 2027)",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/lectures/Lecture%207%20-%20OpenMP%20-%20A%202027.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "lecture",
+   "title": "הרצאה 9 · GPU ו-CUDA",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/lectures/Lecture%209%20-%20GPU%20and%20CUDA.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "תרגול 2",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/tutorials/ps02.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "תרגול 3",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/tutorials/ps03.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "תרגול 4",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/tutorials/ps04.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "תרגול 5",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/tutorials/ps05.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "תרגול 6",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/tutorials/ps06.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "תרגול 7",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/tutorials/ps07.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "תרגול 8",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/tutorials/ps08.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "תרגול 9",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/tutorials/ps09.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "תרגול 10",
+   "section": "Lectures",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/tutorials/ps10.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "עבודה 1 · קבצי המשימה",
+   "section": "Assignment 1",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/assignments/assignment1-operation_b7.zip",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "עבודה 2",
+   "section": "Assignment 2",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/assignments/assignment2.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "עבודה 2 · קוד התחלתי",
+   "section": "Assignment 2",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/assignments/assignment2-starter.zip",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "עבודה 3",
+   "section": "Assignment 3",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/assignments/assignment3.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "kind": "exercise",
+   "title": "עבודה 3 · קוד התחלתי",
+   "section": "Assignment 3",
+   "url": "https://github.com/yoeldavi/course-materials/blob/main/high-performance/assignments/assignment3-starter.zip",
+   "added": "2026-12-27"
+  }
+ ],
+ "tabs": [
+  {
+   "tab": "הרצאות",
+   "kinds": [
+    "lecture"
+   ]
+  },
+  {
+   "tab": "תרגול",
+   "kinds": [
+    "exercise"
+   ]
+  },
+  {
+   "tab": "שאלות בקיאות",
+   "kinds": [
+    "exam"
+   ]
+  }
+ ]
+}
